@@ -52,3 +52,10 @@ The package exports:
 `Plural` and `SelectOrdinal` have `name`, `cases`, and `offset` attributes;
 `Select` has `name` and `cases`. Each case has a `selector` and a `body`,
 which is a list of nodes.
+
+## Design notes
+
+The window stores values eagerly rather than keeping running aggregates. Running
+sums drift with floating point over long streams, and recomputing from a small
+buffer is cheap enough that the drift is not worth the speed.
+
