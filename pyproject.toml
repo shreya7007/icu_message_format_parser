@@ -1,6 +1,6 @@
 [project]
 name = "icu-message-format-parser"
-version = "0.1.0"
+version = "0.1.1"
 description = "Turns ICU MessageFormat text into an AST for plural, select, and selectordinal arguments."
 requires-python = ">=3.10"
 dependencies = []
